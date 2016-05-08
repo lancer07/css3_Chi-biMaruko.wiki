@@ -237,18 +237,6 @@
 			top: 10px;
 			border-radius: 10px;
 		}
-		// &:before{ //左袖子
-		// 	content: "";
-		// 	.sleeve;
-		// 	left: -10px;
-		// 	transform:rotate(50deg);
-		// }
-		// &:after{  //右袖子
-		// 	content :"";
-		// 	.sleeve;
-		// 	right: -10px;
-		// 	transform:rotate(-50deg);
-		// }
 		.collar{
 			z-index: 3;
 			position: absolute;
